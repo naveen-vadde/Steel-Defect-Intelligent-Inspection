@@ -1,41 +1,41 @@
 
-# Python
-__pycache__/
-*.py[cod]
+# Python environment
 .venv/
 venv/
-env/
+__pycache__/
 
 # Secrets
 .env
-.env.*
-!.env.example
 
-# Python cache
-*.cache
+# Dataset images
+data/raw/
+data/processed/images/
+data/processed/labels/
 
-# YOLO model weights
+# Image files anywhere in project
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.webp
+
+# Model weights
 *.pt
 *.pth
 *.onnx
 
 # Training outputs
 runs/
-wandb/
+*.cache
 
-# Node.js
+# Frontend
 node_modules/
 frontend/node_modules/
 frontend/dist/
-backend/node_modules/
 
-# IDE
+# Logs and IDE
+*.log
 .vscode/
 .idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
