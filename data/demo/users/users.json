@@ -1,0 +1,5 @@
+[
+ {
+  "note": "Demo user is created from DEMO_USER_EMAIL / DEMO_USER_PASSWORD in .env (development only)."
+ }
+]

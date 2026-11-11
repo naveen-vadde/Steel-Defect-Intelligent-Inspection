@@ -1,0 +1,26 @@
+{
+  "source": "C:\\Users\\L470\\Documents\\ffff-project\\steel-defect-intelligent-inspection\\data\\original",
+  "images_found": 1440,
+  "labels_found": 1439,
+  "valid_pairs": 1439,
+  "missing_labels": [
+    "crazing_240.jpg"
+  ],
+  "orphan_labels": [],
+  "corrupt_images": [],
+  "bad_label_files": {},
+  "empty_label_images": 0,
+  "split_counts": {
+    "train": 1007,
+    "val": 287,
+    "test": 145
+  },
+  "class_distribution": {
+    "crazing": 524,
+    "inclusion": 852,
+    "patches": 688,
+    "pitted_surface": 345,
+    "rolled-in_scale": 496,
+    "scratches": 427
+  }
+}

@@ -1,0 +1,26 @@
+# Demo stack. For production edit secrets and set DATA_MODE / DETECTION_MODE.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: sdi
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me-db}
+      POSTGRES_DB: sdi
+    volumes: [pgdata:/var/lib/postgresql/data]
+  backend:
+    build: { context: ., dockerfile: Dockerfile.backend }
+    environment:
+      DATABASE_URL: postgresql+psycopg2://sdi:${POSTGRES_PASSWORD:-change-me-db}@db:5432/sdi
+      DATA_MODE: ${DATA_MODE:-demo}
+      DETECTION_MODE: ${DETECTION_MODE:-mock}
+      JWT_SECRET: ${JWT_SECRET:-change-me-before-production}
+      CORS_ORIGINS: http://localhost:8080
+    volumes: [./storage:/app/storage, ./models:/app/models]
+    depends_on: [db]
+    ports: ["8000:8000"]
+  frontend:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on: [backend]
+volumes:
+  pgdata:

@@ -1,0 +1,67 @@
+/* Design tokens: steel-plant control-room palette. Severity is always paired with a glyph + text. */
+:root {
+  --font-ui: 'Source Sans 3', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display: 'Barlow Semi Condensed', 'Arial Narrow', 'Segoe UI', sans-serif;
+
+  --bg: #e9edf0;
+  --surface: #ffffff;
+  --surface-2: #f3f6f8;
+  --surface-3: #e6ebef;
+  --ink: #13202b;
+  --ink-2: #485968;
+  --ink-3: #6f8190;
+  --line: #d3dbe1;
+  --line-strong: #b7c3cc;
+
+  --accent: #0b6e8a;
+  --accent-hover: #095a72;
+  --accent-soft: #dcedf2;
+  --on-accent: #ffffff;
+
+  --rail: #0f1b26;
+  --rail-ink: #b9c7d3;
+  --rail-active: #1b2e3f;
+
+  --sev-low: #217a35;   --sev-low-bg: #e1f3e5;
+  --sev-medium: #8f5f00; --sev-medium-bg: #fbefce;
+  --sev-high: #b83c06;  --sev-high-bg: #fde3d4;
+  --sev-critical: #b32020; --sev-critical-bg: #fbdada;
+  --sev-none: #485968;  --sev-none-bg: #e6ebef;
+  --ok: #217a35; --warn: #8f5f00; --danger: #b32020; --info: #0b6e8a;
+
+  --demo: #7a3fb0; --demo-bg: #efe4f8;
+
+  --r-sm: 4px; --r-md: 8px; --r-lg: 12px;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px;
+  --shadow: 0 1px 2px rgba(15, 27, 38, 0.06), 0 4px 14px rgba(15, 27, 38, 0.05);
+  --focus: 0 0 0 3px rgba(11, 110, 138, 0.35);
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #0b1218;
+  --surface: #121c26;
+  --surface-2: #17232f;
+  --surface-3: #1e2d3b;
+  --ink: #e5edf3;
+  --ink-2: #a2b3c2;
+  --ink-3: #7b8e9e;
+  --line: #243646;
+  --line-strong: #35495b;
+  --accent: #3bb4d6;
+  --accent-hover: #63c6e2;
+  --accent-soft: #123341;
+  --on-accent: #07202a;
+  --rail: #08101a;
+  --rail-active: #162636;
+  --sev-low: #5fd27a;   --sev-low-bg: #14301d;
+  --sev-medium: #f0b74a; --sev-medium-bg: #3a2c0c;
+  --sev-high: #ff9559;  --sev-high-bg: #3d2012;
+  --sev-critical: #ff7b7b; --sev-critical-bg: #421616;
+  --sev-none: #a2b3c2;  --sev-none-bg: #1e2d3b;
+  --ok: #5fd27a; --warn: #f0b74a; --danger: #ff7b7b; --info: #3bb4d6;
+  --demo: #c79bf0; --demo-bg: #2a1a3c;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 18px rgba(0, 0, 0, 0.25);
+  --focus: 0 0 0 3px rgba(59, 180, 214, 0.45);
+  color-scheme: dark;
+}

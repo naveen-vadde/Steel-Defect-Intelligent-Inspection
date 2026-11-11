@@ -1,0 +1,18 @@
+{
+  "_comment": "CLASS MAPPING. The list index MUST equal the class_id used in your YOLO label files. Edit this file if your dataset uses a different order. Verify against your own dataset before training.",
+  "classes": [
+    {"id": 0, "name": "crazing",        "display": "Crazing",         "severity_weight": 1},
+    {"id": 1, "name": "inclusion",      "display": "Inclusion",       "severity_weight": 2},
+    {"id": 2, "name": "patches",        "display": "Patches",         "severity_weight": 1},
+    {"id": 3, "name": "pitted_surface", "display": "Pitted Surface",  "severity_weight": 2},
+    {"id": 4, "name": "rolled-in_scale","display": "Rolled-in Scale", "severity_weight": 1},
+    {"id": 5, "name": "scratches",      "display": "Scratches",       "severity_weight": 1}
+  ],
+  "severity_rules": {
+    "_comment": "DEMO RULE-BASED severity. Points = area + class weight + confidence + count. Thresholds map total points to a level.",
+    "area_ratio_points": [[0.005, 0], [0.02, 1], [0.06, 2], [1.0, 3]],
+    "confidence_points": [[0.5, 0], [0.8, 1], [1.01, 2]],
+    "count_points": [[2, 0], [4, 1], [999, 2]],
+    "level_thresholds": [[3, "low"], [5, "medium"], [6, "high"], [99, "critical"]]
+  }
+}

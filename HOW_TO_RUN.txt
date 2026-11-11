@@ -1,0 +1,18 @@
+HOW TO RUN (DEMO MODE)  -  needs Python 3.10+ and Node 18+
+=========================================================
+1. Unzip, open a terminal in this folder.
+2. Backend:
+     cp .env.example .env            (Windows: copy .env.example .env)
+     pip install -r backend/requirements.txt
+     python -m backend.seed
+     python -m uvicorn backend.app.main:app --port 8000
+3. Frontend (second terminal):
+     cd frontend
+     npm install
+     npm run dev
+4. Open http://localhost:5173  ->  "Continue with demo account"
+     (or demo@steel-inspect.local / demo-pass-123)
+   API docs: http://localhost:8000/docs
+
+Tests:   python -m pytest        |   cd frontend && npm test
+Your own data/model: read STEEL_DEFECT_PLATFORM_DATA_AND_SETUP_GUIDE.docx (or docs/ORIGINAL_DATA_SETUP.md, docs/MODEL_SETUP.md)
